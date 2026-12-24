@@ -5,19 +5,23 @@ import IconGitHub from './IconGitHub.vue'
 defineProps<{
   project: Project
 }>()
+
+const openUrl = (url: string) => {
+  window.open(url, '_blank', 'noopener noreferrer')
+}
 </script>
 
 <template>
   <article class="project">
     <div class="project__head">
       <h3 class="project__title">
-        <a :href="project.url" target="_blank" rel="noopener noreferrer">
-          {{ project.name }}<span class="project__arrow" aria-hidden="true">↗</span>
-        </a>
+        <div :href="project.url" target="_blank" rel="noopener noreferrer">
+          {{ project.name }}<span v-if="project.url" class="project__arrow" aria-hidden="true" @click="openUrl(project.url|| '')">在线地址</span>
+        </div>
       </h3>
       <a
         class="project__repo"
-        :href="project.url"
+        :href="project.githubUrl"
         target="_blank"
         rel="noopener noreferrer"
         :aria-label="`${project.name} on GitHub (opens in a new tab)`"
@@ -81,6 +85,8 @@ defineProps<{
   color: var(--faint);
   font-size: 0.78em;
   font-weight: 400;
+  cursor: pointer;
+  color: var(--accent);
   transition:
     color 0.16s ease,
     transform 0.16s ease;

@@ -50,8 +50,8 @@ async function scrollToSection(id: SectionId) {
 <template>
   <header class="site-header">
     <div class="container header-inner">
-      <RouterLink to="/" class="brand" aria-label="Shiqi — home" @click="handleHomeClick">
-        Shiqi<span class="brand__dot" aria-hidden="true">.</span>
+      <RouterLink to="/" class="brand" aria-label="刘杭 — home" @click="handleHomeClick">
+        <span class="brand__dot" aria-hidden="true"></span>
       </RouterLink>
 
       <nav class="nav" aria-label="Primary">

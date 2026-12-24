@@ -3,28 +3,28 @@ import IconGitHub from '../components/IconGitHub.vue'
 import ProjectItem from '../components/ProjectItem.vue'
 import { projects } from '../data/projects'
 
-const currently = [
-  'Frontend Development',
-  'AI Application Development',
-  'LLM / Agent / RAG',
-  'Personal Projects',
-]
+// const currently = [
+//   'Frontend Development',
+//   'AI Application Development',
+//   'LLM / Agent / RAG',
+//   'Personal Projects',
+// ]
 </script>
 
 <template>
   <div class="home container">
     <section class="intro" aria-labelledby="intro-title">
       <h1 id="intro-title" class="intro__title">
-        你好<span class="intro__dot" aria-hidden="true">.</span>
+        你好，欢迎来到我的空间<span class="intro__dot" aria-hidden="true"></span>
       </h1>
     </section>
 
-    <section id="currently" class="section" aria-labelledby="currently-title">
+    <!-- <section id="currently" class="section" aria-labelledby="currently-title">
       <h2 id="currently-title" class="section__title">Currently</h2>
       <ul class="currently">
         <li v-for="item in currently" :key="item">{{ item }}</li>
       </ul>
-    </section>
+    </section> -->
 
     <section id="projects" class="section" aria-labelledby="projects-title">
       <h2 id="projects-title" class="section__title">在线项目</h2>
@@ -32,7 +32,7 @@ const currently = [
         <ProjectItem v-for="project in projects" :key="project.name" :project="project" />
       </div>
     </section>
-
+<!-- 
     <section id="about" class="section" aria-labelledby="about-title">
       <h2 id="about-title" class="section__title">About</h2>
       <div class="prose">
@@ -46,12 +46,12 @@ const currently = [
           What keeps me interested is building useful tools and practical side projects.
         </p>
       </div>
-    </section>
+    </section> -->
 
     <section id="contact" class="section section--contact" aria-labelledby="contact-title">
       <h2 id="contact-title" class="section__title">Contact</h2>
       <div class="contact">
-        <p class="contact__lead">Feel free to reach out — email is the fastest way to get me.</p>
+        <!-- <p class="contact__lead">Feel free to reach out — email is the fastest way to get me.</p> -->
 
         <dl class="contact__list">
           <div class="contact__row">
